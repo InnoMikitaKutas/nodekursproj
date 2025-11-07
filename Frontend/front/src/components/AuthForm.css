@@ -1,0 +1,107 @@
+.auth-container {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 2rem 1rem; /* Добавляем отступы для мобильных */
+  /* Мы используем 'flex: 1' из App.css, чтобы занять все место 
+    (100vh - 60px Navbar-a), и 'align-items' центрирует форму.
+  */
+}
+
+.auth-form {
+  background-color: #25252a;
+  padding: 2rem;
+  border-radius: 8px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.4);
+  width: 100%;
+  max-width: 400px; /* Ограничиваем макс. ширину */
+}
+
+.auth-form h2 {
+  text-align: center;
+  color: #66fcf1;
+  margin-top: 0;
+  margin-bottom: 1.5rem;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+.form-group label {
+  display: block;
+  margin-bottom: 0.5rem;
+  color: #c5c6c7;
+}
+
+.form-group input[type="text"],
+.form-group input[type="password"],
+.form-group input[type="email"],
+.form-group input[type="file"] {
+  width: 100%;
+  padding: 0.75rem;
+  border: 1px solid #45454b;
+  border-radius: 4px;
+  background-color: #1a1a1d;
+  color: #c5c6c7;
+}
+
+.auth-form button {
+  width: 100%;
+  padding: 0.75rem;
+  border: none;
+  border-radius: 4px;
+  background-color: #66fcf1;
+  color: #1a1a1d;
+  font-size: 1rem;
+  font-weight: bold;
+  cursor: pointer;
+  transition: background-color 0.3s;
+}
+
+.auth-form button:hover {
+  background-color: #5be0d4;
+}
+
+.auth-form p {
+  text-align: center;
+  margin-top: 1rem;
+}
+
+.auth-form p a {
+  color: #66fcf1;
+  text-decoration: none;
+}
+
+.error {
+  background-color: #4b1a1d;
+  color: #f8d7da;
+  border: 1px solid #f5c6cb;
+  padding: 0.75rem;
+  border-radius: 4px;
+  text-align: center;
+  margin-bottom: 1rem;
+}
+
+/* Стили для второго шага регистрации */
+.avatar-preview {
+  width: 100px;
+  height: 100px;
+  border-radius: 50%;
+  object-fit: cover;
+  margin: 0 auto 1rem auto;
+  display: block;
+  border: 2px solid #66fcf1;
+}
+
+/* --- АДАПТИВНАЯ ВЕРСТКА --- */
+
+@media (max-width: 480px) {
+  .auth-form {
+    padding: 1.5rem; /* Уменьшаем padding на совсем маленьких экранах */
+  }
+
+  .auth-form h2 {
+    font-size: 1.5rem;
+  }
+}
